@@ -7,7 +7,7 @@ Thank you for considering contributing! 🎉
 ### Reporting Bugs 🐛
 
 **Before submitting a bug report:**
-1. Check [existing issues](https://github.com/YOUR_USERNAME/phone-internet-manager/issues)
+1. Check [existing issues](https://github.com/Imroj-Hassan/phone-internet-manager/issues)
 2. Try the [troubleshooting guide](TROUBLESHOOTING.md)
 3. Test with latest version
 
@@ -47,7 +47,7 @@ Open an issue with:
 
 1. **Fork the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/phone-internet-manager.git
+   git clone https://github.com/Imroj-Hassan/phone-internet-manager.git
    cd phone-internet-manager
    ```
 
@@ -221,8 +221,8 @@ We'd love help with:
 
 ## ❓ Questions?
 
-- **General questions**: [GitHub Discussions](https://github.com/YOUR_USERNAME/phone-internet-manager/discussions)
-- **Bug reports**: [GitHub Issues](https://github.com/YOUR_USERNAME/phone-internet-manager/issues)
+- **General questions**: [GitHub Discussions](https://github.com/Imroj-Hassan/phone-internet-manager/discussions)
+- **Bug reports**: [GitHub Issues](https://github.com/Imroj-Hassan/phone-internet-manager/issues)
 - **Security issues**: Email directly (don't post publicly)
 
 ## 📜 License

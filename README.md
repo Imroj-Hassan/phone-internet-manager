@@ -41,13 +41,13 @@ A beautiful, production-ready GUI application to share your laptop's internet co
 **One command installation:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/phone-internet-manager/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Imroj-Hassan/phone-internet-manager/main/install.sh | bash
 ```
 
 Or **manual installation**:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/phone-internet-manager.git
+git clone https://github.com/Imroj-Hassan/phone-internet-manager.git
 cd phone-internet-manager
 chmod +x install.sh
 ./install.sh
@@ -174,12 +174,12 @@ MIT License - feel free to use for personal or commercial projects.
 If this tool helped you, please:
 - ⭐ Star this repository
 - 🐦 Share on social media
-- 🍕 [Buy me a pizza](https://www.buymeacoffee.com/YOUR_USERNAME)
+- 🍕 [Buy me a pizza](https://www.buymeacoffee.com/Imroj-Hassan)
 
 ## 📞 Contact
 
-- **Issues**: [GitHub Issues](https://github.com/YOUR_USERNAME/phone-internet-manager/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/YOUR_USERNAME/phone-internet-manager/discussions)
+- **Issues**: [GitHub Issues](https://github.com/Imroj-Hassan/phone-internet-manager/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Imroj-Hassan/phone-internet-manager/discussions)
 
 ---
 

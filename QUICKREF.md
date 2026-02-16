@@ -2,7 +2,7 @@
 
 ## Installation
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/phone-internet-manager/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Imroj-Hassan/phone-internet-manager/main/install.sh | bash
 ```
 
 ## First Time Setup
@@ -80,8 +80,8 @@ rm ~/.local/share/applications/phone-internet-manager.desktop
 
 ## Support
 - 📖 Docs: [README.md](README.md)
-- 🐛 Issues: [GitHub Issues](https://github.com/YOUR_USERNAME/phone-internet-manager/issues)
-- 💬 Discuss: [GitHub Discussions](https://github.com/YOUR_USERNAME/phone-internet-manager/discussions)
+- 🐛 Issues: [GitHub Issues](https://github.com/Imroj-Hassan/phone-internet-manager/issues)
+- 💬 Discuss: [GitHub Discussions](https://github.com/Imroj-Hassan/phone-internet-manager/discussions)
 
 ## Tips
 - Keep phone unlocked during use

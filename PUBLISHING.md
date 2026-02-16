@@ -21,8 +21,8 @@ GitHub will show you commands. Use these:
 ```bash
 cd ~/phone-internet-manager-repo
 
-# Add GitHub as remote (replace YOUR_USERNAME with your GitHub username)
-git remote add origin https://github.com/YOUR_USERNAME/phone-internet-manager.git
+# Add GitHub as remote (replace Imroj-Hassan with your GitHub username)
+git remote add origin https://github.com/Imroj-Hassan/phone-internet-manager.git
 
 # Push code to GitHub
 git push -u origin main
@@ -39,19 +39,19 @@ git push -u origin main
 After pushing, edit these files on GitHub directly:
 
 ### In `README.md`:
-Replace all instances of `YOUR_USERNAME` with your actual GitHub username:
+Replace all instances of `Imroj-Hassan` with your actual GitHub username:
 ```markdown
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/phone-internet-manager/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Imroj-Hassan/phone-internet-manager/main/install.sh | bash
 ```
 → Change to:
 ```markdown
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/phone-internet-manager/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Imroj-Hassan/phone-internet-manager/main/install.sh | bash
 ```
 
 ### In `install.sh`:
 Update the documentation URL at the bottom:
 ```bash
-echo "📖 Documentation: https://github.com/YOUR_USERNAME/phone-internet-manager"
+echo "📖 Documentation: https://github.com/Imroj-Hassan/phone-internet-manager"
 ```
 
 ## Step 4: Add Topics (Tags)
@@ -93,7 +93,7 @@ Share your laptop's WiFi with Android phone via USB cable.
 
 ### 📥 Installation
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/phone-internet-manager/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Imroj-Hassan/phone-internet-manager/main/install.sh | bash
 ```
 
 ### 📋 Requirements
@@ -124,9 +124,9 @@ If you want automated releases:
 
 ### Add to README.md badges:
 ```markdown
-![GitHub release](https://img.shields.io/github/v/release/YOUR_USERNAME/phone-internet-manager)
-![GitHub downloads](https://img.shields.io/github/downloads/YOUR_USERNAME/phone-internet-manager/total)
-![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME/phone-internet-manager)
+![GitHub release](https://img.shields.io/github/v/release/Imroj-Hassan/phone-internet-manager)
+![GitHub downloads](https://img.shields.io/github/downloads/Imroj-Hassan/phone-internet-manager/total)
+![GitHub stars](https://img.shields.io/github/stars/Imroj-Hassan/phone-internet-manager)
 ```
 
 ### Share on social media:
@@ -203,7 +203,7 @@ Check GitHub Insights:
 Before announcing publicly:
 
 - [ ] Code pushed to GitHub
-- [ ] README.md has correct URLs (no YOUR_USERNAME)
+- [ ] README.md has correct URLs (no Imroj-Hassan)
 - [ ] LICENSE file included (MIT)
 - [ ] CONTRIBUTING.md guides contributors
 - [ ] TROUBLESHOOTING.md helps users
@@ -222,7 +222,7 @@ Before announcing publicly:
 After setup, users can install with:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/phone-internet-manager/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Imroj-Hassan/phone-internet-manager/main/install.sh | bash
 ```
 
 **Example** (if your username is `john`):
@@ -243,4 +243,4 @@ Common issues:
 **Ready to publish?** Follow steps 1-10 above! 🚀
 
 Your project will be live at:
-`https://github.com/YOUR_USERNAME/phone-internet-manager`
+`https://github.com/Imroj-Hassan/phone-internet-manager`
